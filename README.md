@@ -94,10 +94,7 @@ $ flutter doctor
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown   34 mins               █████████████████░░░░░░░░   67.54 %
-Dart       13 mins               ██████▓░░░░░░░░░░░░░░░░░░   27.19 %
-JSON       2 mins                █░░░░░░░░░░░░░░░░░░░░░░░░   04.01 %
-Other      0 secs                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.27 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
